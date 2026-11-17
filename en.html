@@ -17,7 +17,7 @@
 <body>
 <p class="lang"><a href="index.html">Deutsche Version</a></p>
 <h1>Privacy Policy – Aufblick (WSD – “What Should I Do”)</h1>
-<p class="meta">Last updated: October 20, 2026</p>
+<p class="meta">Last updated: November 16, 2026</p>
 <p>This privacy policy applies to the Android app <strong>“Aufblick”</strong> (on Google Play and
 below also called “WSD – What Should I Do” or “WSD”).</p>
 
@@ -76,7 +76,9 @@ your device and is never transmitted to us or to third parties:</strong></p>
     foreground, so it can reliably block apps you chose in real time. WSD does <strong>not read screen
     content, input, or any personal data</strong> through this API — the only exceptions are the two
     Reels/Shorts blocking features described below, which are only active after your explicit
-    consent. Information obtained via the
+    consent. When a time you chose runs out while you are in a blocked app, WSD also registers
+    <em>that</em> you scroll there (not what is shown), so the break starts with your next scroll
+    instead of in the middle of something; it starts after one minute at the latest anyway. Information obtained via the
     accessibility API is neither stored (beyond the moment of detection) nor transmitted or shared with
     third parties. You can disable this at any time in your system settings.</li>
   <li><strong>“Block Instagram Reels”:</strong> Offered during setup, but off by default and only active
@@ -174,9 +176,10 @@ analytics tool <strong>PostHog</strong>. We deliberately use PostHog's <strong>E
     identifier, type of verification, gems awarded), habit saved or deleted, to-do created or
     completed, reminder set (yes/no), check-in submitted (number of questions answered), reflection
     saved (mood selected), blocking overlay shown (reason: daily limit, break, Reels or Shorts; which
-    overlay variant), feed left (Reels or Shorts), “how long?” question shown (no attributes), session
+    overlay variant), feed left (Reels or Shorts), “how long?” question shown (only whether the plan was offered as a
+    list or as “This or that” cards), session
     started (minutes chosen; whether the plan came from a to-do, an idea, your own text or nowhere —
-    not the text itself), follow-up answered (done yes/no), reminder shown (which kind of reminder; not which app
+    not the text itself; list or “This or that”, and how many “This or that” rounds were played), follow-up answered (done yes/no), reminder shown (which kind of reminder; not which app
     and not the minutes),a blocking setting loosened on trial (kind
     of setting — block list, limit or feed — and whether it starts later; not which app and not the
     value), a trial ended (kind of setting; kept, reverted, undone or cancelled), feedback submitted
