@@ -1,0 +1,47 @@
+/* Shared by all pages. System fonts only, so nothing is loaded from elsewhere. */
+:root {
+  color-scheme: light dark;
+  --page: #fbfaf8;
+  --text: #1f1d1b;
+  --quiet: #5c5c63;
+  --link: #a4530f;
+  --line: #e3dfd9;
+  --sky-top: #deecfd;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #16161a;
+    --text: #f1efec;
+    --quiet: #aeaeb2;
+    --link: #f4bc8c;
+    --line: #34343b;
+    --sky-top: #1f2a48;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--page) linear-gradient(var(--sky-top), var(--page)) 0 0 / 100% 16rem no-repeat;
+  color: var(--text);
+  font: 1.0625rem/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+header, main, footer { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem; }
+nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1.25rem; padding-top: .5rem; }
+/* High enough for a finger. */
+nav a { display: inline-block; padding: .65rem 0; }
+h1, h2, h3 { hyphens: manual; }
+h1 { font-size: 2rem; line-height: 1.2; margin: 1.75rem 0 .5rem; text-wrap: balance; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.25rem 0 .5rem; }
+h3 { font-size: 1.0625rem; margin: 1.5rem 0 .25rem; }
+p, ul, ol, address { margin: .5rem 0 1rem; }
+ul, ol { padding-left: 1.25rem; }
+li { margin: .35rem 0; }
+a { color: var(--link); text-underline-offset: .15em; }
+a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; border-radius: 2px; }
+address { font-style: normal; }
+.quiet { color: var(--quiet); }
+footer { margin-top: 3rem; padding-bottom: 2rem; }
+footer nav { border-top: 1px solid var(--line); }
